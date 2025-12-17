@@ -1,0 +1,447 @@
+{
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD",
+		"resource_type": "azurerm_resource_group",
+		"resource_name": "res-0"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.AAD/DomainServices/peers.com.br": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.AAD/domainServices/peers.com.br/initialReplicaSetId/89ef12a2-ec00-4ac5-8714-d903fd78e321",
+		"resource_type": "azurerm_active_directory_domain_service",
+		"resource_name": "res-1"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb",
+		"resource_type": "azurerm_lb",
+		"resource_name": "res-2"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/backendAddressPools/YU8QVUKWGLFGKE9Be": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/backendAddressPools/YU8QVUKWGLFGKE9Be",
+		"resource_type": "azurerm_lb_backend_address_pool",
+		"resource_name": "res-3"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/inboundNatRules/QAGA03XVE2395UJPsh": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/inboundNatRules/QAGA03XVE2395UJPsh",
+		"resource_type": "azurerm_lb_nat_rule",
+		"resource_name": "res-4"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/inboundNatRules/X73TIIF9YHQF0DVPsh": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/inboundNatRules/X73TIIF9YHQF0DVPsh",
+		"resource_type": "azurerm_lb_nat_rule",
+		"resource_name": "res-5"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-0639564955544be1a3fc5c1b97997831-nic": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-0639564955544be1a3fc5c1b97997831-nic",
+		"resource_type": "azurerm_network_interface",
+		"resource_name": "res-6"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-0639564955544be1a3fc5c1b97997831-nic/ipConfigurations/QAGA03XVE2395UJIpcfg/loadBalancerBackendAddressPools/L3N1YnNjcmlwdGlvbnMvZDRhNDk2YzItOWZjNy00YzIxLWI2NTEtMjZjNDQ5M2FjMTNhL3Jlc291cmNlR3JvdXBzL2F6dS1yZy1BenVyZUZpbGVzLVNELVBSRC9wcm92aWRlcnMvTWljcm9zb2Z0Lk5ldHdvcmsvbG9hZEJhbGFuY2Vycy9hYWRkcy04OWVmMTJhMmVjMDA0YWM1ODcxNGQ5MDNmZDc4ZTMyMS1sYi9iYWNrZW5kQWRkcmVzc1Bvb2xzL1lVOFFWVUtXR0xGR0tFOUJl": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-0639564955544be1a3fc5c1b97997831-nic/ipConfigurations/QAGA03XVE2395UJIpcfg|/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/backendAddressPools/YU8QVUKWGLFGKE9Be",
+		"resource_type": "azurerm_network_interface_backend_address_pool_association",
+		"resource_name": "res-7"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-0639564955544be1a3fc5c1b97997831-nic/ipConfigurations/QAGA03XVE2395UJIpcfg/loadBalancerInboundNatRules/L3N1YnNjcmlwdGlvbnMvZDRhNDk2YzItOWZjNy00YzIxLWI2NTEtMjZjNDQ5M2FjMTNhL3Jlc291cmNlR3JvdXBzL2F6dS1yZy1BenVyZUZpbGVzLVNELVBSRC9wcm92aWRlcnMvTWljcm9zb2Z0Lk5ldHdvcmsvbG9hZEJhbGFuY2Vycy9hYWRkcy04OWVmMTJhMmVjMDA0YWM1ODcxNGQ5MDNmZDc4ZTMyMS1sYi9pbmJvdW5kTmF0UnVsZXMvUUFHQTAzWFZFMjM5NVVKUHNo": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-0639564955544be1a3fc5c1b97997831-nic/ipConfigurations/QAGA03XVE2395UJIpcfg|/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/inboundNatRules/QAGA03XVE2395UJPsh",
+		"resource_type": "azurerm_network_interface_nat_rule_association",
+		"resource_name": "res-8"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-cc8deb834f144968b07c94da3fd890a5-nic": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-cc8deb834f144968b07c94da3fd890a5-nic",
+		"resource_type": "azurerm_network_interface",
+		"resource_name": "res-9"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-cc8deb834f144968b07c94da3fd890a5-nic/ipConfigurations/X73TIIF9YHQF0DVIpcfg/loadBalancerBackendAddressPools/L3N1YnNjcmlwdGlvbnMvZDRhNDk2YzItOWZjNy00YzIxLWI2NTEtMjZjNDQ5M2FjMTNhL3Jlc291cmNlR3JvdXBzL2F6dS1yZy1BenVyZUZpbGVzLVNELVBSRC9wcm92aWRlcnMvTWljcm9zb2Z0Lk5ldHdvcmsvbG9hZEJhbGFuY2Vycy9hYWRkcy04OWVmMTJhMmVjMDA0YWM1ODcxNGQ5MDNmZDc4ZTMyMS1sYi9iYWNrZW5kQWRkcmVzc1Bvb2xzL1lVOFFWVUtXR0xGR0tFOUJl": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-cc8deb834f144968b07c94da3fd890a5-nic/ipConfigurations/X73TIIF9YHQF0DVIpcfg|/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/backendAddressPools/YU8QVUKWGLFGKE9Be",
+		"resource_type": "azurerm_network_interface_backend_address_pool_association",
+		"resource_name": "res-10"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-cc8deb834f144968b07c94da3fd890a5-nic/ipConfigurations/X73TIIF9YHQF0DVIpcfg/loadBalancerInboundNatRules/L3N1YnNjcmlwdGlvbnMvZDRhNDk2YzItOWZjNy00YzIxLWI2NTEtMjZjNDQ5M2FjMTNhL3Jlc291cmNlR3JvdXBzL2F6dS1yZy1BenVyZUZpbGVzLVNELVBSRC9wcm92aWRlcnMvTWljcm9zb2Z0Lk5ldHdvcmsvbG9hZEJhbGFuY2Vycy9hYWRkcy04OWVmMTJhMmVjMDA0YWM1ODcxNGQ5MDNmZDc4ZTMyMS1sYi9pbmJvdW5kTmF0UnVsZXMvWDczVElJRjlZSFFGMERWUHNo": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkInterfaces/aadds-cc8deb834f144968b07c94da3fd890a5-nic/ipConfigurations/X73TIIF9YHQF0DVIpcfg|/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/loadBalancers/aadds-89ef12a2ec004ac58714d903fd78e321-lb/inboundNatRules/X73TIIF9YHQF0DVPsh",
+		"resource_type": "azurerm_network_interface_nat_rule_association",
+		"resource_name": "res-11"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/NSG-AzureFiles-SD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/NSG-AzureFiles-SD",
+		"resource_type": "azurerm_network_security_group",
+		"resource_name": "res-12"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/NSG-AzureFiles-SD/securityRules/Allow-VPN-P2S-to-Azure-Files": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/NSG-AzureFiles-SD/securityRules/Allow-VPN-P2S-to-Azure-Files",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-13"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/aadds-nsg": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/aadds-nsg",
+		"resource_type": "azurerm_network_security_group",
+		"resource_name": "res-14"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/aadds-nsg/securityRules/AllowPSRemoting": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/aadds-nsg/securityRules/AllowPSRemoting",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-15"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/aadds-nsg/securityRules/AllowRD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/networkSecurityGroups/aadds-nsg/securityRules/AllowRD",
+		"resource_type": "azurerm_network_security_rule",
+		"resource_name": "res-16"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net",
+		"resource_type": "azurerm_private_dns_zone",
+		"resource_name": "res-17"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/virtualNetworkLinks/azu-vnlink-vnet-azurefiles-SD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/virtualNetworkLinks/azu-vnlink-vnet-azurefiles-SD",
+		"resource_type": "azurerm_private_dns_zone_virtual_network_link",
+		"resource_name": "res-18"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/privateEndpoints/azu-pe-azurefiles-SD-PRD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/privateEndpoints/azu-pe-azurefiles-SD-PRD",
+		"resource_type": "azurerm_private_endpoint",
+		"resource_name": "res-19"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/publicIPAddresses/aadds-89ef12a2ec004ac58714d903fd78e321-pip": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/publicIPAddresses/aadds-89ef12a2ec004ac58714d903fd78e321-pip",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-20"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/publicIPAddresses/azu-pip-vpngtw-azurefiles-SD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/publicIPAddresses/azu-pip-vpngtw-azurefiles-SD",
+		"resource_type": "azurerm_public_ip",
+		"resource_name": "res-21"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworkGateways/azu-vpngtw1-azurefiles-SD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworkGateways/azu-vpngtw1-azurefiles-SD",
+		"resource_type": "azurerm_virtual_network_gateway",
+		"resource_name": "res-22"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD",
+		"resource_type": "azurerm_virtual_network",
+		"resource_name": "res-23"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/GatewaySubnet": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/GatewaySubnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-24"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/aadds-subnet": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/aadds-subnet",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-25"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/aadds-subnet-01": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/aadds-subnet-01",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-26"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/aadds-subnet-01/networkSecurityGroups/L3N1YnNjcmlwdGlvbnMvZDRhNDk2YzItOWZjNy00YzIxLWI2NTEtMjZjNDQ5M2FjMTNhL3Jlc291cmNlR3JvdXBzL2F6dS1yZy1BenVyZUZpbGVzLVNELVBSRC9wcm92aWRlcnMvTWljcm9zb2Z0Lk5ldHdvcmsvbmV0d29ya1NlY3VyaXR5R3JvdXBzL2FhZGRzLW5zZw==": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/aadds-subnet-01",
+		"resource_type": "azurerm_subnet_network_security_group_association",
+		"resource_name": "res-27"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/subnet-privateendpoints": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/subnet-privateendpoints",
+		"resource_type": "azurerm_subnet",
+		"resource_name": "res-28"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/subnet-privateendpoints/networkSecurityGroups/L3N1YnNjcmlwdGlvbnMvZDRhNDk2YzItOWZjNy00YzIxLWI2NTEtMjZjNDQ5M2FjMTNhL3Jlc291cmNlR3JvdXBzL2F6dS1yZy1BenVyZUZpbGVzLVNELVBSRC9wcm92aWRlcnMvTWljcm9zb2Z0Lk5ldHdvcmsvbmV0d29ya1NlY3VyaXR5R3JvdXBzL05TRy1BenVyZUZpbGVzLVNE": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Network/virtualNetworks/azu-vnet-azurefiles-SD-PRD/subnets/subnet-privateendpoints",
+		"resource_type": "azurerm_subnet_network_security_group_association",
+		"resource_name": "res-29"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt",
+		"resource_type": "azurerm_recovery_services_vault",
+		"resource_name": "res-30"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/DailyPolicy-mhp06fwv": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/DailyPolicy-mhp06fwv",
+		"resource_type": "azurerm_backup_policy_file_share",
+		"resource_name": "res-31"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/DefaultPolicy": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/DefaultPolicy",
+		"resource_type": "azurerm_backup_policy_vm",
+		"resource_name": "res-32"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/EnhancedPolicy": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/EnhancedPolicy",
+		"resource_type": "azurerm_backup_policy_vm",
+		"resource_name": "res-33"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/HourlyLogBackup": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.RecoveryServices/vaults/vault-mhp06fpt/backupPolicies/HourlyLogBackup",
+		"resource_type": "azurerm_backup_policy_vm_workload",
+		"resource_name": "res-34"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles",
+		"resource_type": "azurerm_storage_account",
+		"resource_name": "res-37"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-gatewaydiagnosticlog": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-gatewaydiagnosticlog",
+		"resource_type": "azurerm_storage_container",
+		"resource_name": "res-39"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-ikediagnosticlog": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-ikediagnosticlog",
+		"resource_type": "azurerm_storage_container",
+		"resource_name": "res-40"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-p2sdiagnosticlog": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-p2sdiagnosticlog",
+		"resource_type": "azurerm_storage_container",
+		"resource_name": "res-41"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-routediagnosticlog": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/blobServices/default/containers/insights-logs-routediagnosticlog",
+		"resource_type": "azurerm_storage_container",
+		"resource_name": "res-42"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/fileServices/default/shares/azu-fileshare-azfiles-hdd1": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/fileServices/default/shares/azu-fileshare-azfiles-hdd1",
+		"resource_type": "azurerm_storage_share",
+		"resource_name": "res-44"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/fileServices/default/shares/azu-fs-hdd-bo-servdesk": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/fileServices/default/shares/azu-fs-hdd-bo-servdesk",
+		"resource_type": "azurerm_storage_share",
+		"resource_name": "res-45"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/fileServices/default/shares/dados-sharepoint-2025": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/fileServices/default/shares/dados-sharepoint-2025",
+		"resource_type": "azurerm_storage_share",
+		"resource_name": "res-46"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles/queueServices/default": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-AzureFiles-SD-PRD/providers/Microsoft.Storage/storageAccounts/storage1azfiles",
+		"resource_type": "azurerm_storage_account_queue_properties",
+		"resource_name": "res-48"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/qaga03xve2395uj": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/qaga03xve2395uj",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-50"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/storage1azfiles": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/storage1azfiles",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-51"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/vpngw000000": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/vpngw000000",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-52"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/vpngw000001": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/vpngw000001",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-53"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/x73tiif9yhqf0dv": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.Network/privateDnsZones/privatelink.file.core.windows.net/A/x73tiif9yhqf0dv",
+		"resource_type": "azurerm_private_dns_a_record",
+		"resource_name": "res-54"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd",
+		"resource_type": "azurerm_log_analytics_workspace",
+		"resource_name": "res-56"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|AlphabeticallySortedComputers": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|AlphabeticallySortedComputers",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-57"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|StaleComputers": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|StaleComputers",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-58"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|dataPointsPerManagementGroup": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|dataPointsPerManagementGroup",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-59"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|dataTypeDistribution": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_General|dataTypeDistribution",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-60"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllEvents": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllEvents",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-61"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslog": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslog",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-62"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslogByFacility": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslogByFacility",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-63"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslogByProcessName": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslogByProcessName",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-64"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslogsWithErrors": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AllSyslogsWithErrors",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-65"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AverageHTTPRequestTimeByClientIPAddress": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AverageHTTPRequestTimeByClientIPAddress",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-66"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AverageHTTPRequestTimeHTTPMethod": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|AverageHTTPRequestTimeHTTPMethod",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-67"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountIISLogEntriesClientIPAddress": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountIISLogEntriesClientIPAddress",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-68"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountIISLogEntriesHTTPRequestMethod": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountIISLogEntriesHTTPRequestMethod",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-69"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountIISLogEntriesHTTPUserAgent": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountIISLogEntriesHTTPUserAgent",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-70"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfIISLogEntriesByHostRequestedByClient": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfIISLogEntriesByHostRequestedByClient",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-71"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfIISLogEntriesByURLForHost": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfIISLogEntriesByURLForHost",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-72"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfIISLogEntriesByURLRequestedByClient": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfIISLogEntriesByURLRequestedByClient",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-73"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfWarningEvents": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|CountOfWarningEvents",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-74"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|DisplayBreakdownRespondCodes": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|DisplayBreakdownRespondCodes",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-75"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsByEventLog": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsByEventLog",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-76"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsByEventSource": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsByEventSource",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-77"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsByEventsID": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsByEventsID",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-78"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsInOMBetween2000to3000": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsInOMBetween2000to3000",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-79"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsWithStartedinEventID": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|EventsWithStartedinEventID",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-80"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|FindMaximumTimeTakenForEachPage": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|FindMaximumTimeTakenForEachPage",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-81"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|IISLogEntriesForClientIP": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|IISLogEntriesForClientIP",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-82"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|ListAllIISLogEntries": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|ListAllIISLogEntries",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-83"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|NoOfConnectionsToOMSDKService": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|NoOfConnectionsToOMSDKService",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-84"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|ServerRestartTime": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|ServerRestartTime",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-85"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|Show404PagesList": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|Show404PagesList",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-86"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|ShowServersThrowingInternalServerError": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|ShowServersThrowingInternalServerError",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-87"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesReceivedByEachAzureRoleInstance": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesReceivedByEachAzureRoleInstance",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-88"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesReceivedByEachIISComputer": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesReceivedByEachIISComputer",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-89"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesRespondedToClientsByClientIPAddress": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesRespondedToClientsByClientIPAddress",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-90"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesRespondedToClientsByEachIISServerIPAddress": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesRespondedToClientsByEachIISServerIPAddress",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-91"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesSentByClientIPAddress": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|TotalBytesSentByClientIPAddress",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-92"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|WarningEvents": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|WarningEvents",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-93"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|WindowsFireawallPolicySettingsChanged": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|WindowsFireawallPolicySettingsChanged",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-94"
+	},
+	"/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|WindowsFireawallPolicySettingsChangedByMachines": {
+		"resource_id": "/subscriptions/d4a496c2-9fc7-4c21-b651-26c4493ac13a/resourceGroups/azu-rg-azurefiles-sd-prd/providers/Microsoft.OperationalInsights/workspaces/azu-logsworkspace-azurefiles-prd/savedSearches/LogManagement(azu-logsworkspace-azurefiles-prd)_LogManagement|WindowsFireawallPolicySettingsChangedByMachines",
+		"resource_type": "azurerm_log_analytics_saved_search",
+		"resource_name": "res-95"
+	}
+}
