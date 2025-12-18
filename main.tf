@@ -13,6 +13,7 @@ resource "azurerm_resource_group" "res-0" {
     resourceOwner = "marcos.munck@peers.com.br"
   }
 }
+/*
 resource "azurerm_active_directory_domain_service" "res-1" {
   domain_configuration_type = "FullySynced"
   domain_name               = "peers.com.br"
@@ -34,7 +35,7 @@ resource "azurerm_active_directory_domain_service" "res-1" {
     azurerm_resource_group.res-0
     # One of azurerm_subnet.res-26,azurerm_subnet_network_security_group_association.res-27 (can't auto-resolve as their ids are identical)
   ]
-}
+}*/
 resource "azurerm_lb" "res-2" {
   location            = "eastus2"
   name                = "aadds-89ef12a2ec004ac58714d903fd78e321-lb"
@@ -243,6 +244,7 @@ resource "azurerm_private_dns_zone" "res-17" {
     azurerm_resource_group.res-0
   ]
 }
+/*
 resource "azurerm_private_dns_zone_virtual_network_link" "res-18" {
   name                  = "azu-vnlink-vnet-azurefiles-SD"
   private_dns_zone_name = "privatelink.file.core.windows.net"
@@ -263,7 +265,7 @@ resource "azurerm_private_dns_zone_virtual_network_link" "res-18" {
   depends_on = [
     azurerm_private_dns_zone.res-17
   ]
-}
+}*/
 resource "azurerm_private_endpoint" "res-19" {
   location            = "eastus2"
   name                = "azu-pe-azurefiles-SD-PRD"
@@ -293,6 +295,7 @@ resource "azurerm_private_endpoint" "res-19" {
     # One of azurerm_subnet.res-28,azurerm_subnet_network_security_group_association.res-29 (can't auto-resolve as their ids are identical)
   ]
 }
+/*
 resource "azurerm_public_ip" "res-20" {
   allocation_method   = "Static"
   domain_name_label   = "cust-p-e-e-r-s-0-c-o-m-0-b-89ef12a2-ec00-4ac5-8714-d903fd78e321"
@@ -309,7 +312,8 @@ resource "azurerm_public_ip" "res-20" {
   depends_on = [
     azurerm_resource_group.res-0
   ]
-}
+}*/
+/*
 resource "azurerm_public_ip" "res-21" {
   allocation_method   = "Static"
   domain_name_label   = "peers-azurefiles-sd"
@@ -332,7 +336,8 @@ resource "azurerm_public_ip" "res-21" {
   depends_on = [
     azurerm_resource_group.res-0
   ]
-}
+}*/
+/*
 resource "azurerm_virtual_network_gateway" "res-22" {
   location            = "eastus2"
   name                = "azu-vpngtw1-azurefiles-SD"
@@ -365,7 +370,8 @@ resource "azurerm_virtual_network_gateway" "res-22" {
     aad_tenant    = "https://login.microsoftonline.com/b9e68103-376a-402b-87f6-a3b10658e7c4/"
     address_space = ["172.30.0.0/24"]
   }
-}
+}*/
+/*
 resource "azurerm_virtual_network" "res-23" {
   address_space       = ["10.0.0.0/16"]
   location            = "eastus2"
@@ -381,7 +387,8 @@ resource "azurerm_virtual_network" "res-23" {
   depends_on = [
     azurerm_resource_group.res-0
   ]
-}
+}*/
+/*
 resource "azurerm_subnet" "res-24" {
   address_prefixes     = ["10.0.255.0/27"]
   name                 = "GatewaySubnet"
@@ -390,7 +397,8 @@ resource "azurerm_subnet" "res-24" {
   depends_on = [
     azurerm_virtual_network.res-23
   ]
-}
+}*/
+/*
 resource "azurerm_subnet" "res-25" {
   address_prefixes     = ["10.0.0.0/24"]
   name                 = "aadds-subnet"
@@ -399,8 +407,8 @@ resource "azurerm_subnet" "res-25" {
   depends_on = [
     azurerm_virtual_network.res-23
   ]
-}
-resource "azurerm_subnet" "res-26" {
+}*/
+/*resource "azurerm_subnet" "res-26" {
   address_prefixes     = ["10.0.2.0/24"]
   name                 = "aadds-subnet-01"
   resource_group_name  = "azu-rg-AzureFiles-SD-PRD"
@@ -408,11 +416,13 @@ resource "azurerm_subnet" "res-26" {
   depends_on = [
     azurerm_virtual_network.res-23
   ]
-}
+}*/
+/*
 resource "azurerm_subnet_network_security_group_association" "res-27" {
   network_security_group_id = azurerm_network_security_group.res-14.id
   subnet_id                 = azurerm_subnet.res-26.id
-}
+}*/
+/*
 resource "azurerm_subnet" "res-28" {
   address_prefixes     = ["10.0.1.0/24"]
   name                 = "subnet-privateendpoints"
@@ -421,11 +431,12 @@ resource "azurerm_subnet" "res-28" {
   depends_on = [
     azurerm_virtual_network.res-23
   ]
-}
+}*/
+/*
 resource "azurerm_subnet_network_security_group_association" "res-29" {
   network_security_group_id = azurerm_network_security_group.res-12.id
   subnet_id                 = azurerm_subnet.res-28.id
-}
+} */
 resource "azurerm_recovery_services_vault" "res-30" {
   location            = "eastus2"
   name                = "vault-mhp06fpt"
